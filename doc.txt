@@ -1,0 +1,190 @@
+
+Plano Estratégico – Mint of Albion
+Plataforma Modular, IA Tática e Otimização Profissional de Economia no Albion Online  
+📆 Versão: Junho de 2025  
+🎮 Projeto liderado por: Artur FBN  
+
+---
+
+1. Visão Geral do Projeto
+
+Nome: Mint of Albion  
+Descrição: Plataforma web modular para jogadores de Albion Online, com foco em análise econômica, arbitragem, craft, refino, ilha, coleta e roteiros. Traz painel de fama pessoal, sistema de inteligência artificial tática por nível e monetização estratégica.  
+Objetivo: Auxiliar o jogador a tomar decisões mais lucrativas com base nos dados do jogo e perfil individual.
+
+---
+
+2. Tecnologias Utilizadas
+
+- Frontend: React.js + Vite  
+- Backend: Firebase (Auth + Firestore + Stripe)  
+- APIs: Albion Data Project (preços), GitHub Models (IA)  
+- Hospedagem: Vercel / Firebase Hosting  
+- Futuro: Flutter ou React Native (mobile)
+
+---
+
+3. Estrutura Modular
+
+🔹 Craft
+- Cálculo por cidade  
+- Lucro com e sem foco  
+- Simulação visual + input do jogador
+
+🔹 Refino
+- Comparação entre cidades e taxas  
+- Margem líquida com foco / sem foco  
+- Estimativa de lucro com taxa de mercado
+
+🔹 Rotas
+- Planejamento logístico  
+- Sugestão de montaria e avaliação de risco  
+- Simulação de carga e tempo
+
+🔹 PvP e Eventos
+- Alertas de zonas vermelhas  
+- Rastreamento de baús e guerras  
+
+🔹 Arbitragem
+- Lucro por cidade + mercado negro  
+- Destaques com IA ou navegação manual  
+- Filtros por liquidez, margem e tipo de item
+
+🔹 Painel de Fama do Jogador
+- Fame de:
+  - Armas, armaduras, botas, capacetes  
+  - Capas, bolsas  
+  - Comidas, poções  
+  - Ferramentas  
+- Fame de coleta/refino  
+- Uso de foco, tipo de conta e cidade base  
+- Atualização obrigatória semanal
+
+🔹 IA Tática Modular
+
+Nível  Nome  Plano  Função
+0  Manual  Grátis  Sem IA, acesso direto aos dados
+1  Busca Cautelosa  Premium Básico  Itens com giro alto e lucro seguro
+2  Busca Oportunista  Premium Avançado  Margens maiores, giro moderado
+3  Busca Agressiva  Premium Avançado + IA  Altas margens com risco e baixa liquidez
+4  IA Mista Preditiva  IA Pro Add-on  Customizada com fama, histórico, ilha e inteligência preditiva
+
+- Seletor visual (nível 0 a 4)  
+- IA ativável por módulo  
+- Possibilidade de teste grátis da IA por 48h  
+
+🔹 Gestão da Ilha Pessoal
+
+🌾 Plantações Vegetais
+- Tipo de semente, foco: sim/não  
+- Retorno por ciclo, cidade e taxa de mercado
+
+🌿 Ervas
+- Erva plantada, tempo de colheita  
+- Valor médio por cidade com taxa
+
+🐴 Animais de Pasto
+- Tipo, ração, crescimento  
+- Valor por unidade com e sem foco
+
+🐯 Enjaulados
+- Montarias raras  
+- Tempo de criação e lucro estimado com risco
+
+🏠 Trabalhadores
+- Tipo e número de casas  
+- Diários enviados e retorno médio  
+- Foco não aplicável
+
+---
+
+4. Monetização Estratégica
+
+Plano  IA Disponível  Limites
+Grátis  Nenhuma  Navegação manual
+Premium Básico  IA Nível 1  Busca cautelosa
+Premium Avançado  IA Níveis 1 a 3  Acesso a modos com alta lucratividade
+IA Pro Add-on  IA Nível 4  IA personalizada por perfil
+
+- Stripe: cartão, boleto, Pix  
+- Firebase Extensions: ativação automática  
+- Histórico de transações por usuário  
+
+---
+
+5. Ordem Técnica de Execução
+
+Item  Etapa  Status
+1  Repositório GitHub  ✅ Concluído
+2  Firebase (Auth + Firestore)  ✅ Concluído
+3  Estrutura React com rotas  🚧 Em execução
+4  Tela de login e painel base  A executar
+5  API Albion e arbitragem  A executar
+6  Craft, Refino e IA  A executar
+7  Painel de Fama funcional  A executar
+8  Ilha: plantações e animais  A executar
+9  Stripe e planos  A executar
+10  Testes finais e MVP online  A executar
+
+
+
+
+
+
+
+
+
+
+
+
+
+                [ 🎮 Tela Inicial ]
+
+          ┌──────────┴────────────┐
+   [ 🔐 Login/Registro ]     [ 👤 Acesso como convidado ]
+
+          ↓
+     [ 🏠 Painel Principal ]
+
+ ┌────────┼────────────┬────────────┬────────────┐
+ ▼        ▼            ▼            ▼            ▼
+📊 Arbitragem  ⚙ Craft/Refino  💰 Lucro Top  🧪 Builds Econômicas  🗺 Transporte
+
+
+
+
+---
+
+6. Cronograma Estimado
+
+Fase  Duração  Resultado
+Setup Inicial  4 dias  GitHub, Firebase e rotas React
+Arbitragem + API  3 a 5 dias  Comparação de preços e IA inicial
+Craft + Refino  5 dias  Simulação com foco e margem real
+Painel Fama + IA  4 dias  Entrada do usuário + IA por estágio
+Módulo da Ilha  4 dias  Controle de produção e retorno líquido
+Pagamento e planos  3 dias  Stripe + permissões dinâmicas
+Ajustes e Publicação  2 dias  MVP no ar com domínio e acesso final
+
+---
+
+7. Planejamento de Conteúdo dos Módulos
+
+Painel de Fama
+- Fame por categoria: craft, refino, coleta  
+- Comidas, poções, ferramentas, armaduras, bolsas, capas  
+- Cidade base, conta Premium, uso de foco  
+
+Ilha
+- Tipo de plantação/animal  
+- Uso de foco  
+- Percentual de retorno  
+- Valor de venda com taxa aplicada  
+
+IA
+- Seletor de modo (0 a 4)  
+- Visibilidade condicionada ao plano  
+- IA personalizada no Pro  
+
+Craft/Refino – Itens de teste:
+- Cajado arcano, espada duas mãos, capa fortificação, tábua carvalho, barras de aço  
